@@ -7,7 +7,11 @@
 #define NK_INCLUDE_VERTEX_BUFFER_OUTPUT
 #define NK_INCLUDE_FONT_BAKING
 #include <stdlib.h>
+#define NK_SIZE_TYPE unsigned long long
+#define NK_POINTER_TYPE unsigned long long
 #include "nuklear.h"
+#define NK_SIZE_TYPE unsigned long long
+#define NK_POINTER_TYPE unsigned long long
 
 static float chemical_nk_default_font_width(nk_handle handle, float height, const char *text, int len) {
     NK_UNUSED(handle);

@@ -610,8 +610,6 @@ public struct Context {
         if(handle != null) {
             if(owns_handle) {
                 ffi::nk_free_context(handle)
-            } else {
-                ffi::nk_free(handle)
             }
             handle = null
         }
